@@ -1,6 +1,8 @@
 # Kemalgeldi Gurbannyyazov
 
-I'm pursuing a Bachelor of Computer Science (Artificial Intelligence) at Taylor's University. During my robotics software internship at HUMAC, I worked on computer vision, robot control, and an operator dashboard.
+I completed my Diploma in Information Technology at Taylor's University (April 2024 – December 2026). I plan to start a Bachelor of Computer Science (Honours) there in January 2027, specialising in Artificial Intelligence.
+
+From January to March 2026, I worked as a Robotics Software Intern at HUMAC, developing computer vision software, robot controls and a web dashboard for operators.
 
 [Resume PDF](Kemalgeldi_Gurbannyyazov_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/kemalgeldigurbannyyazov/)
 
